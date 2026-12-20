@@ -1,0 +1,767 @@
+<!doctype html>
+<!-- Default language setting for this copy: data-default-lang="ru" or "en".
+     If you change it to "en", also change the language switch's aria-label below to "Language". -->
+<html lang="ru" data-default-lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Site metadata for this copy: edit the title and description here and
+       replace images/preview.png with the customer's preview image. After
+       publishing, og:image may point to the full https:// address instead. -->
+  <title>Полдень — кафе и пекарня в Демограде</title>
+  <meta name="description" content="Демонстрационная копия шаблона: вымышленное кафе «Полдень» с собственной пекарней — завтраки, свежий хлеб, обеденное меню и бронь стола.">
+  <meta property="og:title" content="Полдень — кафе и пекарня в Демограде">
+  <meta property="og:description" content="Демонстрационная копия шаблона: вымышленное кафе «Полдень» с собственной пекарней — завтраки, свежий хлеб, обеденное меню и бронь стола.">
+  <meta property="og:image" content="images/preview.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="#hero">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <circle cx="12" cy="12" r="4.2"></circle>
+            <path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4L17 7M7 17l-1.6 1.6"></path>
+          </svg>
+        </span>
+        Полдень
+      </a>
+      <nav class="site-nav">
+        <!-- Links are generated from the sections below with data-nav-ru / data-nav-en. -->
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Язык">
+        <button type="button" data-set-lang="ru" aria-pressed="true">RU</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <!-- Header phone: a formatted duplicate of the main phone link in Contacts. -->
+      <a class="header-phone" href="tel:+79005551212">+7 (900) 555-12-12</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero background photo: replace images/hero.jpg or the path in --hero-image below. -->
+    <section class="hero" id="hero" style="--hero-image: url('images/hero.jpg')" data-nav-ru="Главная" data-nav-en="Home">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="i18n" lang="ru">Кафе и пекарня · Демоград</span>
+            <span class="i18n" lang="en">Cafe and bakery · Demograd</span>
+          </p>
+          <h1>
+            <span class="i18n" lang="ru">Хлеб, кофе и неспешные утра</span>
+            <span class="i18n" lang="en">Bread, coffee and unhurried mornings</span>
+          </h1>
+          <p class="lead">
+            <span class="i18n" lang="ru">Маленькое кафе с собственной пекарней. Завтраки с восьми утра, тёплый хлеб из печи, обеденное меню и стол у окна, за которым хорошо просто сидеть.</span>
+            <span class="i18n" lang="en">A small cafe with its own bakery. Breakfast from eight, warm bread from the oven, a lunch menu and a window table that is simply good to sit at.</span>
+          </p>
+          <div class="actions">
+            <a class="button" href="#menu">
+              <span class="i18n" lang="ru">Смотреть меню</span>
+              <span class="i18n" lang="en">See the menu</span>
+            </a>
+            <a class="button button-ghost" href="https://booking.example.com/polden">
+              <span class="i18n" lang="ru">Забронировать стол</span>
+              <span class="i18n" lang="en">Book a table</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Info bar overlapping the hero and the menu section. -->
+    <div class="hero-bar-wrap">
+      <div class="container">
+        <dl class="hero-bar">
+          <div>
+            <dt>
+              <span class="i18n" lang="ru">Часы</span>
+              <span class="i18n" lang="en">Hours</span>
+            </dt>
+            <dd>8:00–22:00</dd>
+          </div>
+          <div>
+            <dt>
+              <span class="i18n" lang="ru">Завтраки</span>
+              <span class="i18n" lang="en">Breakfast</span>
+            </dt>
+            <dd>8:00–12:00</dd>
+          </div>
+          <div>
+            <dt>
+              <span class="i18n" lang="ru">Адрес</span>
+              <span class="i18n" lang="en">Address</span>
+            </dt>
+            <dd><a href="https://maps.google.com/?q=Demograd%2C+12+Tihaya+St">
+              <span class="i18n" lang="ru">ул. Тихая, 12</span>
+              <span class="i18n" lang="en">12 Tikhaya St</span>
+            </a></dd>
+          </div>
+          <div>
+            <dt>
+              <span class="i18n" lang="ru">Телефон</span>
+              <span class="i18n" lang="en">Phone</span>
+            </dt>
+            <dd><a href="tel:+79005551212">+7 900 555-12-12</a></dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+
+    <section class="section" id="menu" data-nav-ru="Меню" data-nav-en="Menu">
+      <div class="container">
+        <div class="section-intro"><p class="section-eyebrow">
+          <span class="i18n" lang="ru">Меню</span>
+          <span class="i18n" lang="en">Menu</span>
+        </p>
+        <h2>
+          <span class="i18n" lang="ru">Что сегодня на столе</span>
+          <span class="i18n" lang="en">What is on the table today</span>
+        </h2>
+        <p class="section-lead">
+          <span class="i18n" lang="ru">Готовим из сезонных продуктов и печём небольшими партиями. В меню — завтраки, супы, горячее и то, ради чего к нам возвращаются.</span>
+          <span class="i18n" lang="en">We cook with seasonal produce and bake in small batches: breakfasts, soups, hot dishes and the things guests come back for.</span>
+        </p></div>
+
+        <!-- Menu categories: a chip filters the .menu-item cards by data-category. -->
+        <div class="menu-filters" role="group" aria-label="Категории меню">
+          <button class="chip" type="button" data-menu-filter="all" aria-pressed="true">
+            <span class="i18n" lang="ru">Всё меню</span>
+            <span class="i18n" lang="en">Everything</span>
+          </button>
+          <button class="chip" type="button" data-menu-filter="breakfast" aria-pressed="false">
+            <span class="i18n" lang="ru">Завтраки</span>
+            <span class="i18n" lang="en">Breakfast</span>
+          </button>
+          <button class="chip" type="button" data-menu-filter="salads" aria-pressed="false">
+            <span class="i18n" lang="ru">Салаты и закуски</span>
+            <span class="i18n" lang="en">Salads &amp; starters</span>
+          </button>
+          <button class="chip" type="button" data-menu-filter="soups" aria-pressed="false">
+            <span class="i18n" lang="ru">Супы</span>
+            <span class="i18n" lang="en">Soups</span>
+          </button>
+          <button class="chip" type="button" data-menu-filter="main" aria-pressed="false">
+            <span class="i18n" lang="ru">Горячее</span>
+            <span class="i18n" lang="en">Hot dishes</span>
+          </button>
+          <button class="chip" type="button" data-menu-filter="bakery" aria-pressed="false">
+            <span class="i18n" lang="ru">Выпечка</span>
+            <span class="i18n" lang="en">Bakery</span>
+          </button>
+          <button class="chip" type="button" data-menu-filter="drinks" aria-pressed="false">
+            <span class="i18n" lang="ru">Напитки</span>
+            <span class="i18n" lang="en">Drinks</span>
+          </button>
+        </div>
+
+        <ul class="menu-list">
+          <li class="menu-item" data-category="breakfast">
+            <div class="menu-head">
+              <h3>
+                <span class="i18n" lang="ru">Сырники с грушевым вареньем</span>
+                <span class="i18n" lang="en">Syrniki with pear jam</span>
+              </h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">380 ₽</span>
+            </div>
+            <p class="menu-desc">
+              <span class="i18n" lang="ru">Творожные, с ванильным кремом и грушей</span>
+              <span class="i18n" lang="en">Curd pancakes with vanilla cream and pear</span>
+            </p>
+          </li>
+          <li class="menu-item" data-category="breakfast">
+            <div class="menu-head">
+              <h3>
+                <span class="i18n" lang="ru">Яйца бенедикт на бриоши</span>
+                <span class="i18n" lang="en">Eggs Benedict on brioche</span>
+              </h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">450 ₽</span>
+            </div>
+            <p class="menu-desc">
+              <span class="i18n" lang="ru">С ветчиной и голландским соусом</span>
+              <span class="i18n" lang="en">With ham and hollandaise</span>
+            </p>
+          </li>
+          <li class="menu-item" data-category="breakfast">
+            <div class="menu-head">
+              <h3>
+                <span class="i18n" lang="ru">Овсяная каша на кокосовом молоке</span>
+                <span class="i18n" lang="en">Oats on coconut milk</span>
+              </h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">320 ₽</span>
+            </div>
+            <p class="menu-desc">
+              <span class="i18n" lang="ru">С печёным яблоком, корицей и миндалём</span>
+              <span class="i18n" lang="en">With baked apple, cinnamon and almonds</span>
+            </p>
+          </li>
+          <li class="menu-item" data-category="salads">
+            <div class="menu-head">
+              <h3>
+                <span class="i18n" lang="ru">Салат с печёной тыквой</span>
+                <span class="i18n" lang="en">Roast pumpkin salad</span>
+              </h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">420 ₽</span>
+            </div>
+            <p class="menu-desc">
+              <span class="i18n" lang="ru">Фета, кедровые орехи, шпинат, медовый соус</span>
+              <span class="i18n" lang="en">Feta, pine nuts, spinach, honey dressing</span>
+            </p>
+          </li>
+          <li class="menu-item" data-category="salads">
+            <div class="menu-head">
+              <h3>
+                <span class="i18n" lang="ru">Тартин с авокадо</span>
+                <span class="i18n" lang="en">Avocado tartine</span>
+              </h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">390 ₽</span>
+            </div>
+            <p class="menu-desc">
+              <span class="i18n" lang="ru">Ржаной хлеб, яйцо пашот, микрозелень</span>
+              <span class="i18n" lang="en">Rye bread, poached egg, microgreens</span>
+            </p>
+          </li>
+          <li class="menu-item" data-category="salads">
+            <div class="menu-head">
+              <h3>
+                <span class="i18n" lang="ru">Сырная тарелка</span>
+                <span class="i18n" lang="en">Cheese board</span>
+              </h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">590 ₽</span>
+            </div>
+            <p class="menu-desc">
+              <span class="i18n" lang="ru">Пять сыров, мёд, грецкий орех, домашний джем</span>
+              <span class="i18n" lang="en">Five cheeses, honey, walnuts, house jam</span>
+            </p>
+          </li>
+          <li class="menu-item" data-category="soups">
+            <div class="menu-head">
+              <h3>
+                <span class="i18n" lang="ru">Крем-суп из тыквы</span>
+                <span class="i18n" lang="en">Pumpkin cream soup</span>
+              </h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">340 ₽</span>
+            </div>
+            <p class="menu-desc">
+              <span class="i18n" lang="ru">С тыквенными семечками и оливковым маслом</span>
+              <span class="i18n" lang="en">With pumpkin seeds and olive oil</span>
+            </p>
+          </li>
+          <li class="menu-item" data-category="soups">
+            <div class="menu-head">
+              <h3>
+                <span class="i18n" lang="ru">Куриный бульон с домашней лапшой</span>
+                <span class="i18n" lang="en">Chicken broth with handmade noodles</span>
+              </h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">360 ₽</span>
+            </div>
+            <p class="menu-desc">
+              <span class="i18n" lang="ru">Варим с утра, с зеленью и морковью</span>
+              <span class="i18n" lang="en">Simmered since morning, with herbs and carrot</span>
+            </p>
+          </li>
+          <li class="menu-item" data-category="soups">
+            <div class="menu-head">
+              <h3>
+                <span class="i18n" lang="ru">Гаспачо</span>
+                <span class="i18n" lang="en">Gazpacho</span>
+              </h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">330 ₽</span>
+            </div>
+            <p class="menu-desc">
+              <span class="i18n" lang="ru">Холодный томатный суп с базиликом</span>
+              <span class="i18n" lang="en">Chilled tomato soup with basil</span>
+            </p>
+          </li>
+          <li class="menu-item" data-category="main">
+            <div class="menu-head">
+              <h3>
+                <span class="i18n" lang="ru">Паста с лисичками</span>
+                <span class="i18n" lang="en">Pasta with chanterelles</span>
+              </h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">560 ₽</span>
+            </div>
+            <p class="menu-desc">
+              <span class="i18n" lang="ru">Тальятелле, сливки, парм, тимьян</span>
+              <span class="i18n" lang="en">Tagliatelle, cream, parmesan, thyme</span>
+            </p>
+          </li>
+          <li class="menu-item" data-category="main">
+            <div class="menu-head">
+              <h3>
+                <span class="i18n" lang="ru">Куриная грудка на гриле</span>
+                <span class="i18n" lang="en">Grilled chicken breast</span>
+              </h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">490 ₽</span>
+            </div>
+            <p class="menu-desc">
+              <span class="i18n" lang="ru">С пюре из молодого картофеля и соусом из зелени</span>
+              <span class="i18n" lang="en">With new-potato mash and herb sauce</span>
+            </p>
+          </li>
+          <li class="menu-item" data-category="main">
+            <div class="menu-head">
+              <h3>
+                <span class="i18n" lang="ru">Стейк из лосося</span>
+                <span class="i18n" lang="en">Salmon steak</span>
+              </h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">690 ₽</span>
+            </div>
+            <p class="menu-desc">
+              <span class="i18n" lang="ru">Овощи гриль, лимонное масло, укроп</span>
+              <span class="i18n" lang="en">Grilled vegetables, lemon butter, dill</span>
+            </p>
+          </li>
+          <li class="menu-item" data-category="main">
+            <div class="menu-head">
+              <h3>
+                <span class="i18n" lang="ru">Бургер «Полдень»</span>
+                <span class="i18n" lang="en">The Polden burger</span>
+              </h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">540 ₽</span>
+            </div>
+            <p class="menu-desc">
+              <span class="i18n" lang="ru">Говядина, чеддер, карамелизованный лук, булочка из своей пекарни</span>
+              <span class="i18n" lang="en">Beef, cheddar, caramelised onion, our own bun</span>
+            </p>
+          </li>
+          <li class="menu-item" data-category="bakery">
+            <div class="menu-head">
+              <h3>
+                <span class="i18n" lang="ru">Круассан классический</span>
+                <span class="i18n" lang="en">Classic croissant</span>
+              </h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">160 ₽</span>
+            </div>
+            <p class="menu-desc">
+              <span class="i18n" lang="ru">На французском масле, печём дважды в день</span>
+              <span class="i18n" lang="en">Made with French butter, baked twice a day</span>
+            </p>
+          </li>
+          <li class="menu-item" data-category="bakery">
+            <div class="menu-head">
+              <h3>
+                <span class="i18n" lang="ru">Синнабон с корицей</span>
+                <span class="i18n" lang="en">Cinnamon roll</span>
+              </h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">220 ₽</span>
+            </div>
+            <p class="menu-desc">
+              <span class="i18n" lang="ru">С кремом из сливочного сыра</span>
+              <span class="i18n" lang="en">With cream-cheese frosting</span>
+            </p>
+          </li>
+          <li class="menu-item" data-category="bakery">
+            <div class="menu-head">
+              <h3>
+                <span class="i18n" lang="ru">Тарт с сезонными ягодами</span>
+                <span class="i18n" lang="en">Seasonal berry tart</span>
+              </h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">290 ₽</span>
+            </div>
+            <p class="menu-desc">
+              <span class="i18n" lang="ru">Песочная основа, ванильный крем, ягоды с рынка</span>
+              <span class="i18n" lang="en">Shortcrust base, vanilla cream, market berries</span>
+            </p>
+          </li>
+          <li class="menu-item" data-category="bakery">
+            <div class="menu-head">
+              <h3>
+                <span class="i18n" lang="ru">Хлеб на закваске</span>
+                <span class="i18n" lang="en">Sourdough loaf</span>
+              </h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">240 ₽</span>
+            </div>
+            <p class="menu-desc">
+              <span class="i18n" lang="ru">Буханка 600 г, пшенично-ржаная</span>
+              <span class="i18n" lang="en">600 g loaf, wheat and rye</span>
+            </p>
+          </li>
+          <li class="menu-item" data-category="drinks">
+            <div class="menu-head">
+              <h3>
+                <span class="i18n" lang="ru">Капучино</span>
+                <span class="i18n" lang="en">Cappuccino</span>
+              </h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">240 ₽</span>
+            </div>
+            <p class="menu-desc">
+              <span class="i18n" lang="ru">На альтернативном молоке +30 ₽</span>
+              <span class="i18n" lang="en">Plant milk +30 ₽</span>
+            </p>
+          </li>
+          <li class="menu-item" data-category="drinks">
+            <div class="menu-head">
+              <h3>
+                <span class="i18n" lang="ru">Матча-латте</span>
+                <span class="i18n" lang="en">Matcha latte</span>
+              </h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">280 ₽</span>
+            </div>
+            <p class="menu-desc">
+              <span class="i18n" lang="ru">Церемониальная матча, горячая или со льдом</span>
+              <span class="i18n" lang="en">Ceremonial matcha, hot or iced</span>
+            </p>
+          </li>
+          <li class="menu-item" data-category="drinks">
+            <div class="menu-head">
+              <h3>
+                <span class="i18n" lang="ru">Домашний лимонад</span>
+                <span class="i18n" lang="en">House lemonade</span>
+              </h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">260 ₽</span>
+            </div>
+            <p class="menu-desc">
+              <span class="i18n" lang="ru">Облепиха, апельсин, розмарин</span>
+              <span class="i18n" lang="en">Sea buckthorn, orange, rosemary</span>
+            </p>
+          </li>
+          <li class="menu-item" data-category="drinks">
+            <div class="menu-head">
+              <h3>
+                <span class="i18n" lang="ru">Чайник травяного чая</span>
+                <span class="i18n" lang="en">Pot of herbal tea</span>
+              </h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">300 ₽</span>
+            </div>
+            <p class="menu-desc">
+              <span class="i18n" lang="ru">Мята, чабрец, липа и мёд</span>
+              <span class="i18n" lang="en">Mint, thyme, linden and honey</span>
+            </p>
+          </li>
+        </ul>
+
+        <p class="menu-note">
+          <span class="i18n" lang="ru">Цены указаны в рублях. Состав и сезонные позиции уточняйте у официанта.</span>
+          <span class="i18n" lang="en">Prices are in rubles. Ask the staff about ingredients and seasonal dishes.</span>
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="about" data-nav-ru="О кафе" data-nav-en="About">
+      <div class="container">
+        <div class="section-intro"><p class="section-eyebrow">
+          <span class="i18n" lang="ru">О кафе</span>
+          <span class="i18n" lang="en">About</span>
+        </p>
+        <h2>
+          <span class="i18n" lang="ru">Место, куда хочется вернуться</span>
+          <span class="i18n" lang="en">A place you want to come back to</span>
+        </h2>
+        </div><div class="about-layout">
+          <figure class="about-photo">
+            <img src="images/about.jpg" width="640" height="800" alt="Бариста готовит капучино" data-alt-ru="Бариста готовит капучино" data-alt-en="A barista making a cappuccino">
+          </figure>
+          <div class="about-text">
+            <p>
+              <span class="i18n" lang="ru">«Полдень» открылся в 2016 году на первом этаже старого дома на Тихой улице. Сначала здесь была только пекарня: две печи, один стол и очередь за хлебом к утру.</span>
+              <span class="i18n" lang="en">Polden opened in 2016 on the ground floor of an old house on Tikhaya Street. At first it was just a bakery: two ovens, one table and a morning queue for bread.</span>
+            </p>
+            <p>
+              <span class="i18n" lang="ru">Сейчас к хлебу добавились завтраки, кофе и обеденное меню. Мы по-прежнему работаем небольшой командой, знаем постоянных гостей по именам и печём столько, сколько сможем продать за день.</span>
+              <span class="i18n" lang="en">Today breakfasts, coffee and a lunch menu have joined the bread. We still work as a small team, know our regular guests by name and bake only as much as we can sell in a day.</span>
+            </p>
+            <ul class="about-facts">
+              <li>
+                <strong>
+                  <span class="i18n" lang="ru">Своя пекарня</span>
+                  <span class="i18n" lang="en">Our own bakery</span>
+                </strong>
+                <span>
+                  <span class="i18n" lang="ru">Хлеб и выпечка выходят из печи каждое утро.</span>
+                  <span class="i18n" lang="en">Bread and pastries come out of the oven every morning.</span>
+                </span>
+              </li>
+              <li>
+                <strong>
+                  <span class="i18n" lang="ru">60 посадочных мест</span>
+                  <span class="i18n" lang="en">60 seats</span>
+                </strong>
+                <span>
+                  <span class="i18n" lang="ru">Тихий зал, стол у окна и терраса до сентября.</span>
+                  <span class="i18n" lang="en">A quiet room, the window table and a terrace until September.</span>
+                </span>
+              </li>
+              <li>
+                <strong>
+                  <span class="i18n" lang="ru">Сезонное меню</span>
+                  <span class="i18n" lang="en">Seasonal menu</span>
+                </strong>
+                <span>
+                  <span class="i18n" lang="ru">Обновляем четыре раза в год и по погоде.</span>
+                  <span class="i18n" lang="en">Updated four times a year and whenever the weather turns.</span>
+                </span>
+              </li>
+            </ul>
+            <p class="about-signature">
+              <span class="i18n" lang="ru">Анна и Марк, основатели «Полдня»</span>
+              <span class="i18n" lang="en">Anna and Mark, founders of Polden</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services" data-nav-ru="Услуги" data-nav-en="Services">
+      <div class="container">
+        <div class="section-intro"><p class="section-eyebrow">
+          <span class="i18n" lang="ru">Услуги</span>
+          <span class="i18n" lang="en">Services</span>
+        </p>
+        <h2>
+          <span class="i18n" lang="ru">Нас можно занять целиком</span>
+          <span class="i18n" lang="en">You can take the whole place</span>
+        </h2>
+        <p class="section-lead">
+          <span class="i18n" lang="ru">Проводим банкеты, печём на заказ и собираем кофе для офисов. Всё обсуждаем заранее — по телефону или в почте.</span>
+          <span class="i18n" lang="en">We host celebrations, take pastry orders and bring coffee to offices. We plan everything in advance by phone or email.</span>
+        </p></div>
+        <ul class="cards">
+          <li class="card service-card">
+            <span class="card-index" aria-hidden="true">01</span>
+            <h3>
+              <span class="i18n" lang="ru">Банкеты и праздники</span>
+              <span class="i18n" lang="en">Celebrations</span>
+            </h3>
+            <p>
+              <span class="i18n" lang="ru">Зал на 40 гостей, своё меню и декор. Обсуждаем повод, гостей и бюджет за неделю.</span>
+              <span class="i18n" lang="en">A room for 40 guests, a custom menu and decoration. We plan the occasion, guests and budget a week ahead.</span>
+            </p>
+          </li>
+          <li class="card service-card">
+            <span class="card-index" aria-hidden="true">02</span>
+            <h3>
+              <span class="i18n" lang="ru">Выпечка на заказ</span>
+              <span class="i18n" lang="en">Pastry orders</span>
+            </h3>
+            <p>
+              <span class="i18n" lang="ru">Торты, тарты и хлеб к празднику. Принимаем заказы за 48 часов, хлеб — за сутки.</span>
+              <span class="i18n" lang="en">Cakes, tarts and bread for an occasion. Order 48 hours ahead, bread a day ahead.</span>
+            </p>
+          </li>
+          <li class="card service-card">
+            <span class="card-index" aria-hidden="true">03</span>
+            <h3>
+              <span class="i18n" lang="ru">Кофе для офиса</span>
+              <span class="i18n" lang="en">Office coffee</span>
+            </h3>
+            <p>
+              <span class="i18n" lang="ru">Наборы кофе и выпечки каждое утро по будням. Привозим в пределах Демограда.</span>
+              <span class="i18n" lang="en">Coffee and pastry boxes every weekday morning, delivered around Demograd.</span>
+            </p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="reviews" data-nav-ru="Отзывы" data-nav-en="Reviews">
+      <div class="container">
+        <div class="section-intro"><p class="section-eyebrow">
+          <span class="i18n" lang="ru">Отзывы</span>
+          <span class="i18n" lang="en">Reviews</span>
+        </p>
+        <h2>
+          <span class="i18n" lang="ru">Что говорят гости</span>
+          <span class="i18n" lang="en">What guests say</span>
+        </h2>
+        </div><!-- Reviews are the list items below. An empty list hides the whole section. -->
+        <ul class="reviews" data-materials data-hide-section>
+          <li class="card review-card">
+            <blockquote>
+              <p>
+                <span class="i18n" lang="ru">«Захожу за хлебом по субботам и остаюсь на завтрак. Сырники с грушей — лучшие в городе, а бариста помнит, что я пью матчу без сахара.»</span>
+                <span class="i18n" lang="en">“I come for bread on Saturdays and stay for breakfast. The syrniki with pear are the best in town, and the barista remembers I take my matcha without sugar.”</span>
+              </p>
+            </blockquote>
+            <p class="review-author">
+              <span class="i18n" lang="ru">Ольга, Демоград</span>
+              <span class="i18n" lang="en">Olga, Demograd</span>
+            </p>
+          </li>
+          <li class="card review-card">
+            <blockquote>
+              <p>
+                <span class="i18n" lang="ru">«Заказывали торт на день рождения — за неделю обсудили всё до мелочей, а торт выглядел ровно как на фото. Гости просили визитку.»</span>
+                <span class="i18n" lang="en">“We ordered a birthday cake. Everything was agreed a week ahead, and the cake looked exactly like the photos. Guests asked for the card.”</span>
+              </p>
+            </blockquote>
+            <p class="review-author">
+              <span class="i18n" lang="ru">Дмитрий, ул. Садовая</span>
+              <span class="i18n" lang="en">Dmitry, Sadovaya Street</span>
+            </p>
+          </li>
+          <li class="card review-card">
+            <blockquote>
+              <p>
+                <span class="i18n" lang="ru">«Хорошо приходить с ноутбуком до полудня: тихо, есть розетки и никто не торопит. К двум часам зал наполняется, и это уютно по-своему.»</span>
+                <span class="i18n" lang="en">“It is good to come with a laptop before noon: quiet, sockets, and nobody rushes you. By two the room fills up, which is cosy in its own way.”</span>
+              </p>
+            </blockquote>
+            <p class="review-author">
+              <span class="i18n" lang="ru">Марина, редактор</span>
+              <span class="i18n" lang="en">Marina, editor</span>
+            </p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="photos" data-nav-ru="Фотографии" data-nav-en="Photos">
+      <div class="container">
+        <div class="section-intro"><p class="section-eyebrow">
+          <span class="i18n" lang="ru">Фотографии</span>
+          <span class="i18n" lang="en">Photos</span>
+        </p>
+        <h2>
+          <span class="i18n" lang="ru">Атмосфера «Полдня»</span>
+          <span class="i18n" lang="en">Inside Polden</span>
+        </h2>
+        </div><!-- Photos are the figure items below. An empty grid hides the whole section. -->
+        <div class="photo-grid" data-materials data-hide-section>
+          <figure class="photo-wide">
+            <img src="images/gallery-corner.jpg" width="960" height="640" alt="Уголок с диваном и растениями в зале кафе" data-alt-ru="Уголок с диваном и растениями в зале кафе" data-alt-en="A sofa corner with plants in the cafe">
+          </figure>
+          <figure>
+            <img src="images/gallery-pastry.jpg" width="640" height="640" alt="Витрина с круассанами и тартами" data-alt-ru="Витрина с круассанами и тартами" data-alt-en="A display case of croissants and tarts">
+          </figure>
+          <figure>
+            <img src="images/gallery-table.jpg" width="640" height="640" alt="Капучино и круассан на деревянном столе" data-alt-ru="Капучино и круассан на деревянном столе" data-alt-en="A cappuccino and a croissant on a wooden table">
+          </figure>
+          <figure>
+            <img src="images/gallery-night.jpg" width="640" height="640" alt="Вечерний зал кафе с лампами" data-alt-ru="Вечерний зал кафе с лампами" data-alt-en="The cafe room in the evening with pendant lamps">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="contacts" data-nav-ru="Контакты" data-nav-en="Contacts">
+      <div class="container">
+        <div class="contacts-layout">
+          <div class="contacts-copy">
+            <div class="section-intro"><p class="section-eyebrow">
+              <span class="i18n" lang="ru">Контакты</span>
+              <span class="i18n" lang="en">Contacts</span>
+            </p>
+            <h2>
+              <span class="i18n" lang="ru">Приходите в гости</span>
+              <span class="i18n" lang="en">Come and see us</span>
+            </h2>
+            <p class="section-lead">
+              <span class="i18n" lang="ru">Мы на Тихой улице, в пяти минутах от городского сада. Стол лучше бронировать заранее — особенно на выходные.</span>
+              <span class="i18n" lang="en">We are on Tikhaya Street, five minutes from the city garden. It is best to book a table ahead, especially at weekends.</span>
+            </p></div>
+            <ul class="contacts">
+              <li>
+                <span class="contact-label">
+                  <span class="i18n" lang="ru">Телефон</span>
+                  <span class="i18n" lang="en">Phone</span>
+                </span>
+                <a href="tel:+79005551212">+7 (900) 555-12-12</a>
+              </li>
+              <li>
+                <span class="contact-label">Email</span>
+                <a href="mailto:hello@polden.example">hello@polden.example</a>
+              </li>
+              <li>
+                <span class="contact-label">
+                  <span class="i18n" lang="ru">Адрес</span>
+                  <span class="i18n" lang="en">Address</span>
+                </span>
+                <a href="https://maps.google.com/?q=Demograd%2C+12+Tihaya+St">
+                  <span class="i18n" lang="ru">Демоград, ул. Тихая, 12</span>
+                  <span class="i18n" lang="en">12 Tikhaya St, Demograd</span>
+                </a>
+              </li>
+              <li>
+                <span class="contact-label">
+                  <span class="i18n" lang="ru">Часы работы</span>
+                  <span class="i18n" lang="en">Opening hours</span>
+                </span>
+                <span class="contact-value">
+                  <span class="i18n" lang="ru">Ежедневно, 8:00–22:00</span>
+                  <span class="i18n" lang="en">Every day, 8:00–22:00</span>
+                </span>
+              </li>
+            </ul>
+            <!-- Social profiles are the list items below. An empty list is hidden. -->
+            <ul class="contacts contacts-socials" data-materials>
+              <li>
+                <span class="contact-label">Telegram</span>
+                <a href="https://t.me/polden_demo">@polden_demo</a>
+              </li>
+              <li>
+                <span class="contact-label">VK</span>
+                <a href="https://vk.com/polden_demo">vk.com/polden_demo</a>
+              </li>
+            </ul>
+          </div>
+          <aside class="visit-card">
+            <p class="visit-card-title">
+              <span class="i18n" lang="ru">Бронь стола</span>
+              <span class="i18n" lang="en">Book a table</span>
+            </p>
+            <p>
+              <span class="i18n" lang="ru">Оставьте заявку онлайн или позвоните. На группу от шести человек просим звонить за день.</span>
+              <span class="i18n" lang="en">Send a request online or call us. For groups of six or more, please call a day ahead.</span>
+            </p>
+            <div class="actions">
+              <a class="button" href="https://booking.example.com/polden">
+                <span class="i18n" lang="ru">Забронировать онлайн</span>
+                <span class="i18n" lang="en">Book online</span>
+              </a>
+              <a class="button button-ghost" href="tel:+79005551212">
+                <span class="i18n" lang="ru">Позвонить</span>
+                <span class="i18n" lang="en">Call us</span>
+              </a>
+            </div>
+            <p class="visit-card-foot">
+              <span class="i18n" lang="ru">Демонстрационная копия: бронь и контакты вымышленные.</span>
+              <span class="i18n" lang="en">Demo copy: the booking link and contacts are fictional.</span>
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">Полдень</p>
+      <p>
+        <span class="i18n" lang="ru">Кафе и пекарня. Вымышленное место для демонстрации шаблона сайта.</span>
+        <span class="i18n" lang="en">Cafe and bakery. A fictional place used to demonstrate the site template.</span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Mobile call bar: shown only on narrow screens. -->
+  <a class="call-bar" href="tel:+79005551212">
+    <span class="i18n" lang="ru">Позвонить в кафе</span>
+    <span class="i18n" lang="en">Call the cafe</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
