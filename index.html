@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="ru" data-theme="light">
 <head>
 <meta charset="utf-8">
@@ -107,8 +107,21 @@
   @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: .45 } }
 
   /* ---------- hero ---------- */
-  .hero { padding: clamp(56px, 10vw, 104px) 0 clamp(40px, 6vw, 64px); }
-  .hero .mono { margin: 0 0 22px; }
+  .hero { padding: clamp(26px, 3.4vw, 44px) 0 clamp(40px, 6vw, 64px); }
+  .hero .mono { margin: 0 0 18px; }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 220px;
+    gap: clamp(28px, 5vw, 60px);
+    align-items: start;
+  }
+  .hero-aside { display: flex; flex-direction: column; gap: 16px; }
+  .hero-note { margin: 0; font-size: 13.5px; line-height: 1.5; color: var(--muted); }
+  .hero-note b { color: var(--fg); font-weight: 500; }
+  @media (max-width: 860px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 26px; }
+    .hero-aside { flex-direction: row; align-items: center; gap: 16px; }
+  }
   h1 {
     margin: 0;
     font-size: clamp(2.05rem, 6vw, 4.4rem);
@@ -225,17 +238,53 @@
   .note { margin: 18px 0 0; color: var(--muted); font-size: 14px; }
 
   /* ---------- процесс ---------- */
-  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(18px, 3vw, 30px); }
-  @media (max-width: 760px) { .steps { grid-template-columns: 1fr; } }
-  .step .mono { display: block; margin-bottom: 10px; }
-  .step p { margin: 0; font-size: 15px; color: var(--muted); }
+  .steps { border-top: 1px solid var(--line); }
+  .step {
+    display: grid;
+    grid-template-columns: 84px minmax(0, 1fr);
+    gap: clamp(14px, 3vw, 28px);
+    align-items: baseline;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .step .mono { margin: 0; }
+  @media (max-width: 560px) {
+    .step { grid-template-columns: 46px minmax(0, 1fr); }
+  }
+  .step p { margin: 0; font-size: 15px; color: var(--muted); max-width: 62ch; }
   .step strong { color: var(--fg); font-weight: 500; }
+  #access .step .mono { letter-spacing: .06em; }
+  @media (max-width: 560px) {
+    #access .step { grid-template-columns: 64px minmax(0, 1fr); }
+  }
+
+  /* ---------- доступы ---------- */
+  .lead-s { max-width: 68ch; margin: 0 0 clamp(22px, 3vw, 30px); color: var(--muted); font-size: 15.5px; }
+  .rights {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(20px, 4vw, 48px);
+    margin-top: clamp(24px, 4vw, 36px);
+  }
+  @media (max-width: 760px) { .rights { grid-template-columns: 1fr; } }
+  .rights ul { margin: 10px 0 0; padding: 0; list-style: none; }
+  .rights li {
+    position: relative;
+    padding-left: 18px;
+    margin-bottom: 8px;
+    color: var(--muted);
+    font-size: 14.5px;
+    line-height: 1.5;
+  }
+  .rights li:last-child { margin-bottom: 0; }
+  .rights li::before { content: "—"; position: absolute; left: 0; color: var(--muted); }
 
   /* ---------- о себе ---------- */
-  .about { display: grid; grid-template-columns: 220px 1fr; gap: clamp(24px, 5vw, 56px); align-items: start; }
+  .about { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 5vw, 56px); align-items: start; }
   @media (max-width: 760px) { .about { grid-template-columns: 1fr; } }
   .avatar, .avatar-fallback {
     width: 220px; height: 220px;
+    flex: 0 0 auto;
     border-radius: 20px;
     border: 1px solid var(--line);
   }
@@ -338,23 +387,36 @@
 
   <main>
     <!-- ============ HERO ============ -->
-    <section class="hero" style="border-top:0;padding-top:clamp(56px,10vw,104px)">
-      <p class="mono">фронтенд · лендинги · открытый код</p>
-      <h1>Делаю сайты для небольших бизнесов — за два дня.</h1>
-      <p class="lead">
-        Лендинги для сервисов, автосервисов и кафе: адаптив под телефон, быстрая загрузка,
-        <strong>заявки приходят прямо в Telegram</strong>. Параллельно веду открытое
-        приложение Habit Tracker на Next.js и Tauri.
-      </p>
-      <div class="actions">
-        <a class="btn" href="https://t.me/esperanco" rel="noopener">Написать в Telegram</a>
-        <a class="btn ghost" href="#work">Смотреть работы</a>
+    <section class="hero" style="border-top:0">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="mono">фронтенд · лендинги</p>
+          <h1>Делаю сайты для небольших бизнесов — за два дня.</h1>
+          <p class="lead">
+            Лендинги для сервисов, автосервисов и кафе: адаптив под телефон, быстрая загрузка,
+            <strong>заявки приходят прямо в Telegram</strong>.
+          </p>
+          <div class="actions">
+            <a class="btn" href="https://t.me/esperanco" rel="noopener">Написать в Telegram</a>
+            <a class="btn ghost" href="#work">Смотреть работы</a>
+          </div>
+        </div>
+
+        <aside class="hero-aside">
+          <img class="avatar" alt="Фото Артёма" width="220" height="220" hidden>
+          <span class="avatar-fallback" aria-hidden="true">А</span>
+          <p class="hero-note">
+            <b>Артём</b> — фронтенд-разработчик. Пишу на HTML, CSS и JavaScript,
+            собираю лендинги на своих шаблонах. На связи в Telegram каждый день
+            с 16:00 до 22:00 (UTC+5).
+          </p>
+        </aside>
       </div>
 
       <div class="facts">
-        <div class="fact"><b>от 5 000 ₽</b><small>сайт-визитка с заявками</small></div>
+        <div class="fact"><b>от 3 000 ₽</b><small>сайт-визитка</small></div>
         <div class="fact"><b>2 дня</b><small>срок сдачи</small></div>
-        <div class="fact"><b>Open source</b><small>Habit Tracker на GitHub</small></div>
+        <div class="fact"><b>16:00–22:00</b><small>на связи, пн–вс</small></div>
         <div class="fact"><b>UTC+5</b><small>работаю удалённо</small></div>
       </div>
     </section>
@@ -411,17 +473,20 @@
       <div class="head"><span class="mono">02</span><h2>Что и сколько стоит</h2></div>
 
       <div class="price">
-        <div class="name">Карточка в 2ГИС + Яндекс Бизнес + группа ВК<small>оформлю профиль, чтобы вас находили на картах</small></div>
-        <div class="cost">1 500 ₽</div><div class="time">1 день</div>
+        <div class="name">Карточки 2ГИС, Яндекс Бизнеса и ВК<small>рубрики, услуги с ценами, фото, кнопки связи. Публикация — после проверки площадки</small></div>
+        <div class="cost">3 000 ₽</div><div class="time">2 дня</div>
 
-        <div class="name">Сайт-визитка<small>3–4 экрана, услуги и цены, заявки в Telegram</small></div>
+        <div class="name">Сайт-визитка<small>3–4 блока: услуги, цены, контакты. Без формы заявок</small></div>
+        <div class="cost">3 000 ₽</div><div class="time">2 дня</div>
+
+        <div class="name">Сайт-визитка с заявками в Telegram<small>то же плюс форма: заявка сразу приходит вам в Telegram</small></div>
         <div class="cost">5 000 ₽</div><div class="time">2 дня</div>
 
-        <div class="name">Лендинг под ключ<small>до 7 экранов, тексты под ваш бизнес, публикация на хостинге</small></div>
-        <div class="cost">12 000 ₽</div><div class="time">3 дня</div>
+        <div class="name">Лендинг под ключ<small>до 7 блоков, тексты под ваш бизнес, публикация на хостинге</small></div>
+        <div class="cost">9 000 ₽</div><div class="time">3 дня</div>
 
-        <div class="name">Поддержка и правки<small>обновление цен, меню, акций</small></div>
-        <div class="cost">1 500 ₽ / мес</div><div class="time">—</div>
+        <div class="name">Правки после сдачи<small>текст, цены, фото — в первую неделю бесплатно, дальше 300 ₽ за правку</small></div>
+        <div class="cost">бесплатно</div><div class="time">7 дней</div>
       </div>
 
       <p class="note">
@@ -434,31 +499,85 @@
       <div class="head"><span class="mono">03</span><h2>Как проходит работа</h2></div>
       <div class="steps">
         <div class="step reveal">
-          <span class="mono">шаг 01</span>
-          <p><strong>Вы пишете в Telegram.</strong> Достаточно названия, города и списка услуг — остальное соберу сам.</p>
+          <span class="mono">01</span>
+          <p><strong>Заявка.</strong> 10–15 минут в Telegram: что за бизнес, услуги, цены и куда присылать заявки.</p>
         </div>
         <div class="step reveal">
-          <span class="mono">шаг 02</span>
-          <p><strong>Я собираю демо.</strong> Показываю готовую страницу с вашими услугами и ценами — бесплатно, до оплаты.</p>
+          <span class="mono">02</span>
+          <p><strong>Структура.</strong> Собираю план страницы: какие блоки, что человек видит первым, где кнопка. Согласуем с вами до вёрстки.</p>
         </div>
         <div class="step reveal">
-          <span class="mono">шаг 03</span>
-          <p><strong>50% вперёд — и через два дня сайт.</strong> Подключаю домен, проверяю на телефоне, показываю, как менять цены.</p>
+          <span class="mono">03</span>
+          <p><strong>Сборка.</strong> Верстаю на своём шаблоне, пишу тексты под ваш бизнес, показываю черновик по ссылке.</p>
+        </div>
+        <div class="step reveal">
+          <span class="mono">04</span>
+          <p><strong>Проверка.</strong> Телефон, планшет, компьютер: вёрстка, скорость, формы, ссылки. Правлю, пока не будет чисто.</p>
+        </div>
+        <div class="step reveal">
+          <span class="mono">05</span>
+          <p><strong>Запуск.</strong> Публикую на хостинге, подключаю заявки в Telegram, отдаю исходники. Показываю, как менять цены.</p>
+        </div>
+      </div>
+      <p class="note">Сроки считаю с момента, когда есть все данные: название, услуги, цены. 50% вперёд, остальное — после сдачи.</p>
+    </section>
+
+    <!-- ============ ДОСТУПЫ ============ -->
+    <section id="access">
+      <div class="head"><span class="mono">04</span><h2>Как я получаю доступ</h2></div>
+
+      <p class="lead-s">
+        Карточки и сообщества оформляю под вашим аккаунтом. Пароль не спрашиваю и в чужой аккаунт не захожу:
+        вы приглашаете меня в свою панель, я работаю со своего аккаунта и правлю только контент.
+      </p>
+
+      <div class="steps">
+        <div class="step reveal">
+          <span class="mono">2ГИС</span>
+          <p><strong>Доступ к карточке.</strong> Вы открываете account.2gis.com → «Мой профиль» → «Управление доступом», вписываете мою почту и приглашаете меня. Дальше я заполняю рубрики, услуги с ценами, фото, часы работы и кнопки связи.</p>
+        </div>
+        <div class="step reveal">
+          <span class="mono">Яндекс</span>
+          <p><strong>Роль «представитель».</strong> В Яндекс Бизнесе вы добавляете меня представителем по ID или ссылке. Я заполняю карточку, публикую фото и, если нужно, отвечаю на отзывы.</p>
+        </div>
+        <div class="step reveal">
+          <span class="mono">ВК</span>
+          <p><strong>Администратор сообщества.</strong> Вы добавляете меня в администраторы группы. Я делаю обложку, аватар, меню, товары и первые записи — пароль от страницы для этого не нужен.</p>
+        </div>
+      </div>
+
+      <p class="note">Доступ отзывается в любой момент одной кнопкой. Всё, что уже сделано, остаётся у вас.</p>
+
+      <div class="rights">
+        <div>
+          <span class="mono">чего я не могу</span>
+          <ul>
+            <li>войти в ваш аккаунт или узнать пароль;</li>
+            <li>удалить карточку, сообщество или сайт;</li>
+            <li>забрать бизнес, страницу или домен себе;</li>
+            <li>снять вас с роли владельца или удалить других сотрудников.</li>
+          </ul>
+        </div>
+        <div>
+          <span class="mono">что остаётся у вас</span>
+          <ul>
+            <li>аккаунт и все права владельца — на вас;</li>
+            <li>фото, тексты и макеты, которые я сделал для вас;</li>
+            <li>сайт, домен и исходники — после оплаты;</li>
+            <li>бесплатные правки в первую неделю после сдачи.</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <!-- ============ О СЕБЕ ============ -->
     <section id="about">
-      <div class="head"><span class="mono">04</span><h2>Коротко о себе</h2></div>
+      <div class="head"><span class="mono">05</span><h2>Коротко о себе</h2></div>
       <div class="about">
-        <div class="about-photo">
-          <img class="avatar" alt="Фото Артёма" width="220" height="220" hidden>
-          <span class="avatar-fallback" aria-hidden="true">А</span>
-        </div>
-        <div class="about-text">
-          <p><strong>Меня зовут Артём.</strong> Работаю удалённо.</p>
+        <div>
+          <p><strong>Меня зовут Артём.</strong> Работаю удалённо, на связи каждый день с 16:00 до 22:00 по UTC+5.</p>
           <p>Верстаю на чистом HTML, CSS и JavaScript — без конструкторов и тяжёлых CMS. Поэтому сайт весит немного и открывается на телефоне за пару секунд.</p>
+        </div>
+        <div>
           <p>Habit Tracker — мой первый серьёзный проект: приложение на TypeScript, Next.js и Tauri с локальным SQLite и Telegram-ботом. Открытый код, регулярные релизы. По нему удобно оценить, что я умею делать.</p>
           <p>Для клиентов собираю лендинги на собственных отлаженных шаблонах: это быстрее и дешевле, чем делать дизайн с нуля.</p>
         </div>
@@ -467,7 +586,7 @@
 
     <!-- ============ КОНТАКТ ============ -->
     <section class="contact" id="contact">
-      <p class="mono" style="margin:0 0 18px">05 — контакт</p>
+      <p class="mono" style="margin:0 0 18px">06 — контакт</p>
       <h2>Расскажите про бизнес — пришлю демо в тот же день.</h2>
       <div class="links">
         <a class="pill" href="https://t.me/esperanco" rel="noopener">
